@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/florentino-ameghino/acts",
+ "path": "argentina/buenos-aires/florentino-ameghino/acts",
+ "acts": 204,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Florentino Ameghino (SIBOM)",
+ "name": "Florentino Ameghino",
+ "code": "AR-B-FLORENTINO-AMEGHINO",
+ "language": "es",
+ "coverage": "204 acts, 204 dated versions from 2017-12-29 to 2026-09-18; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-12-29",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Boletín Oficial Municipal de Florentino Ameghino (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
